@@ -1,5 +1,4 @@
 # Hi, I’m Noor 
-
 Graduate from Computer Science (Software Engineering), British University in Egypt, 2026
 
 ```ts

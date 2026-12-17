@@ -1,4 +1,4 @@
-# Hi, I’m Noor 👋
+# Hi, I’m Noor 
 
 🎓 Computer Science (Software Engineering), British University in Egypt, 2026
 
